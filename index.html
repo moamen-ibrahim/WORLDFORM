@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="color-scheme" content="dark">
+    <meta name="application-name" content="WORLDFORM">
+
+    <meta name="description"
+        content="Turn a single word into an extraordinary interactive universe. Create, explore, and share your own world with WORLDFORM.">
+
+    <!-- Social Sharing Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WORLDFORM">
+    <meta property="og:title" content="WORLDFORM — One Word. An Entire Universe.">
+    <meta property="og:description"
+        content="Turn a single word into an extraordinary interactive universe. Create, explore, and share your own world with WORLDFORM.">
+
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="WORLDFORM — One Word. An Entire Universe.">
+    <meta name="twitter:description"
+        content="Turn a single word into an extraordinary interactive universe. Create, explore, and share your own world with WORLDFORM.">
+
+    <meta name="theme-color" content="#090A0B">
+
+    <!-- Branded SVG favicon -->
+    <link
+        rel="icon"
+        type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='7' fill='none' stroke='%23ff633e' stroke-width='1.8'/%3E%3Cellipse cx='20' cy='20' rx='17' ry='7' transform='rotate(-35 20 20)' fill='none' stroke='%23ff633e' stroke-width='1.8'/%3E%3Ccircle cx='31' cy='11' r='2.5' fill='%23ff633e'/%3E%3Ccircle cx='20' cy='20' r='2' fill='%23ff633e'/%3E%3C/svg%3E"
+    >
+
+    <title>WORLDFORM — One Word. An Entire Universe.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Preload the cinematic artwork for an instant intro reveal -->
+    <link rel="preload" as="image" href="/images/worldform-cosmic-background.webp" fetchpriority="high">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Main Cosmic Theme CSS -->
+    <link rel="stylesheet" href="./cosmic-theme.css">
+
+    <!-- Main JavaScript -->
+    <script type="module" src="./script.js"></script>
+
+    <!-- Intro Script -->
+    <script type="module" src="./intro.js"></script>
+
+</head>
+
+<body>
+
+    <!-- WORLDFORM — CINEMATIC WARP INTRO -->
+    <div
+        class="space-intro"
+        id="space-intro"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="space-intro-title"
+        aria-describedby="space-intro-tagline"
+        aria-hidden="true"
+        hidden
+    >
+        <div class="space-intro__background" aria-hidden="true"></div>
+
+        <canvas
+            class="space-intro__starfield"
+            id="space-intro-starfield"
+            aria-hidden="true"
+        ></canvas>
+
+        <div class="space-intro__shade" aria-hidden="true"></div>
+
+        <div class="space-intro__portal" aria-hidden="true">
+            <span class="space-intro__portal-ring space-intro__portal-ring--outer"></span>
+            <span class="space-intro__portal-ring space-intro__portal-ring--middle"></span>
+            <span class="space-intro__portal-ring space-intro__portal-ring--inner"></span>
+            <span class="space-intro__portal-core"></span>
+        </div>
+
+        <div class="space-intro__topline" aria-hidden="true">
+            <span class="space-intro__system-dot"></span>
+            <span>WORLDFORM // UNIVERSE ENGINE</span>
+            <span class="space-intro__topline-status">SYSTEM ONLINE</span>
+        </div>
+
+        <div class="space-intro__content">
+
+            <p class="space-intro__eyebrow">
+                <span></span> YOUR IMAGINATION STARTS HERE
+            </p>
+
+            <div class="space-intro__brand-lockup">
+
+                <svg
+                    class="space-intro__logo"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    aria-hidden="true"
+                >
+                    <circle cx="20" cy="20" r="7" stroke="currentColor" stroke-width="1.5" />
+
+                    <ellipse
+                        cx="20"
+                        cy="20"
+                        rx="17"
+                        ry="7"
+                        transform="rotate(-35 20 20)"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                    />
+
+                    <circle cx="31" cy="11" r="2.5" fill="currentColor" />
+                    <circle cx="20" cy="20" r="2" fill="currentColor" />
+
+                </svg>
+
+                <h1 class="space-intro__name" id="space-intro-title">
+                    WORLDFORM
+                </h1>
+
+            </div>
+
+            <p class="space-intro__tagline" id="space-intro-tagline">
+                ONE WORD.<br>
+                <span>AN ENTIRE UNIVERSE.</span>
+            </p>
+
+            <p class="space-intro__description">
+                Give your imagination a universe of its own.
+            </p>
+
+            <div class="space-intro__actions">
+
+                <button
+                    class="space-intro__enter"
+                    id="space-intro-enter"
+                    type="button"
+                >
+                    <span class="space-intro__enter-icon" aria-hidden="true">✦</span>
+                    <span>ENTER THE UNIVERSE</span>
+
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M4 12h15M12.5 5.5 19 12l-6.5 6.5" />
+                    </svg>
+                </button>
+
+                <span class="space-intro__hint">
+                    A NEW WORLD IS ONE WORD AWAY
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="space-intro__coordinates" aria-hidden="true">
+            <span>01 / IMAGINE</span>
+            <span>02 / CREATE</span>
+            <span>03 / EXPLORE</span>
+        </div>
+
+        <button
+            class="space-intro__skip"
+            id="space-intro-skip"
+            type="button"
+        >
+            SKIP <span aria-hidden="true">↗</span>
+        </button>
+
+        <div class="space-intro__warp" aria-hidden="true"></div>
+
+    </div>
+
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+
+    <!-- ========================================
+            HEADER
+            ======================================== -->
+
+    <header class="site-header" id="top">
+
+        <div class="container header-inner">
+
+            <!-- Brand Logo -->
+            <a href="#top" class="brand" aria-label="WORLDFORM Home">
+
+                <svg
+                    class="brand-symbol"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    aria-hidden="true"
+                >
+
+                    <circle
+                        cx="20"
+                        cy="20"
+                        r="7"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                    />
+
+                    <ellipse
+                        cx="20"
+                        cy="20"
+                        rx="17"
+                        ry="7"
+                        transform="rotate(-35 20 20)"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                    />
+
+                    <circle
+                        cx="31"
+                        cy="11"
+                        r="2.5"
+                        fill="currentColor"
+                    />
+
+                    <circle
+                        cx="20"
+                        cy="20"
+                        r="2"
+                        fill="currentColor"
+                    />
+
+                </svg>
+
+                <span>WORLDFORM<span>.</span></span>
+
+            </a>
+
+
+            <!-- Main Navigation -->
+            <nav class="main-nav" aria-label="Main navigation">
+
+                <a href="#create">Create</a>
+
+                <a href="#how-it-works">How It Works</a>
+
+                <a href="#about">About</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ========================================
+          MAIN CONTENT
+          ======================================== -->
+
+    <main id="main-content">
+
+
+        <!-- ========================================
+              HERO SECTION
+              ======================================== -->
+
+        <section
+            class="hero"
+            id="create"
+            aria-labelledby="hero-title"
+        >
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <p class="eyebrow">
+                        A GENERATIVE WORLD EXPERIENCE
+                    </p>
+
+
+                    <h1 id="hero-title">
+                        One word.
+                        <br>
+                        <span>An entire universe.</span>
+                    </h1>
+
+
+                    <p class="hero-description">
+                        Turn a single word into an extraordinary
+                        universe. Create your world, explore its
+                        beauty, and share your creation.
+                    </p>
+
+
+                    <!-- World Creation Form -->
+                    <form class="world-form" id="world-form">
+
+                        <label for="world-input">
+                            What should your world be called?
+                        </label>
+
+
+                        <div class="input-group">
+
+                            <input
+                                type="text"
+                                id="world-input"
+                                name="worldWord"
+                                placeholder="Enter your word..."
+                                maxlength="24"
+                                autocomplete="off"
+                                autocorrect="off"
+                                spellcheck="false"
+                                required
+                                aria-describedby="world-input-hint"
+                            >
+
+
+                            <button
+                                type="submit"
+                                class="button button--primary"
+                                id="create-button"
+                            >
+                                Create My World
+                            </button>
+
+                        </div>
+
+
+                        <p class="field-hint" id="world-input-hint">
+                            One word is all it takes. Maximum 24 characters.
+                        </p>
+
+                    </form>
+
+
+                    <!-- Form Feedback -->
+                    <p
+                        class="form-feedback"
+                        id="form-feedback"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </div>
+
+
+                <!-- Decorative 3D Scene -->
+                <div class="hero-visual" aria-hidden="true">
+
+                    <canvas id="hero-canvas"></canvas>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+              WORLD CREATION STAGE
+              ======================================== -->
+
+        <section
+            class="creation-stage"
+            id="creation-stage"
+            aria-labelledby="creation-title"
+            hidden
+        >
+
+            <div class="container">
+
+                <div class="creation-content">
+
+                    <p class="eyebrow">
+                        SOMETHING EXTRAORDINARY IS HAPPENING
+                    </p>
+
+
+                    <h2 id="creation-title">
+                        Shaping Your Universe
+                    </h2>
+
+
+                    <p
+                        id="creation-status"
+                        role="status"
+                        aria-live="polite"
+                    >
+                        Preparing your world...
+                    </p>
+
+
+                    <label for="creation-progress">
+                        World creation progress
+                    </label>
+
+
+                    <progress
+                        id="creation-progress"
+                        value="0"
+                        max="100"
+                    >
+                        0%
+                    </progress>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+              GENERATED WORLD EXPERIENCE
+              ======================================== -->
+
+        <section
+            class="world-stage"
+            id="world-stage"
+            aria-labelledby="world-title"
+            hidden
+        >
+
+            <div class="container">
+
+                <div class="world-toolbar">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            YOUR UNIVERSE IS READY
+                        </p>
+
+
+                        <h2 id="world-title">
+                            Your World
+                        </h2>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="button button--secondary"
+                        id="back-to-create"
+                    >
+                        Create Another World
+                    </button>
+
+                </div>
+
+
+                <div class="world-layout">
+
+                    <!-- 3D World Viewport -->
+                    <div class="world-viewport">
+
+                        <canvas
+                            id="world-canvas"
+                            tabindex="0"
+                            aria-label="Interactive 3D world. Focus this viewport, then use the arrow keys to rotate the planet and plus or minus to zoom. You can also use a mouse or touch."
+                            aria-describedby="world-canvas-help"
+                            aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown + -"
+                        >
+                            Your browser does not support HTML canvas.
+                        </canvas>
+
+                    </div>
+
+
+                    <!-- World Information -->
+                    <aside
+                        class="world-panel"
+                        aria-labelledby="world-details-title"
+                    >
+
+                        <h3 id="world-details-title">
+                            Your World DNA
+                        </h3>
+
+
+                        <dl class="world-details">
+
+                            <div>
+
+                                <dt>World Name</dt>
+
+                                <dd id="world-name">—</dd>
+
+                            </div>
+
+
+                            <div>
+
+                                <dt>Biome</dt>
+
+                                <dd id="world-biome">—</dd>
+
+                            </div>
+
+
+                            <div>
+
+                                <dt>Atmosphere</dt>
+
+                                <dd id="world-atmosphere">—</dd>
+
+                            </div>
+
+
+                            <div>
+
+                                <dt>World ID</dt>
+
+                                <dd id="world-id">—</dd>
+
+                            </div>
+
+                        </dl>
+
+
+                        <p class="field-hint" id="world-canvas-help">
+                            Keyboard controls: focus the 3D viewport, then use the arrow keys to rotate the planet and + or − to zoom. You can also drag with a mouse or swipe on a touch screen.
+                        </p>
+
+
+                        <!-- World Actions -->
+                        <div class="world-actions">
+
+                            <button
+                                type="button"
+                                class="button button--secondary"
+                                id="regenerate-button"
+                                disabled
+                            >
+                                Regenerate World
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="button button--secondary"
+                                id="download-button"
+                                disabled
+                            >
+                                Download Image
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="button button--secondary"
+                                id="share-button"
+                                disabled
+                            >
+                                Copy World Link
+                            </button>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+              HOW IT WORKS
+              ======================================== -->
+
+        <section class="how-it-works" id="how-it-works">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        THE EXPERIENCE
+                    </p>
+
+
+                    <h2>
+                        From One Word to a Universe.
+                    </h2>
+
+
+                    <p>
+                        Your imagination is the starting point.
+                        We take care of the rest.
+                    </p>
+
+                </div>
+
+
+                <ol class="steps">
+
+                    <!-- Step 01 -->
+                    <li class="step-card">
+
+                        <span class="step-number">01</span>
+
+
+                        <h3>Choose Your Word</h3>
+
+
+                        <p>
+                            Start with a name, an idea, or a word
+                            that means something to you.
+                        </p>
+
+                    </li>
+
+
+                    <!-- Step 02 -->
+                    <li class="step-card">
+
+                        <span class="step-number">02</span>
+
+
+                        <h3>Create Your Universe</h3>
+
+
+                        <p>
+                            Watch as your word transforms into
+                            a unique procedural 3D world.
+                        </p>
+
+                    </li>
+
+
+                    <!-- Step 03 -->
+                    <li class="step-card">
+
+                        <span class="step-number">03</span>
+
+
+                        <h3>Explore & Share</h3>
+
+
+                        <p>
+                            Discover your creation, capture its
+                            beauty, and share it with the world.
+                        </p>
+
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+              ABOUT SECTION
+              ======================================== -->
+
+        <section class="about" id="about">
+
+            <div class="container">
+
+                <p class="eyebrow">
+                    BEYOND IMAGINATION
+                </p>
+
+
+                <h2>
+                    Every word has a world waiting to be discovered.
+                </h2>
+
+
+                <p>
+                    WORLDFORM is an interactive creative experience
+                    that brings imagination to life through
+                    procedural generation and immersive 3D technology.
+                </p>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ========================================
+          FOOTER
+          ======================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+
+                <a href="#top" class="brand" aria-label="WORLDFORM Home">
+
+                    <!-- WORLDFORM Logo -->
+                    <svg
+                        class="brand-symbol"
+                        viewBox="0 0 40 40"
+                        fill="none"
+                        aria-hidden="true"
+                    >
+
+                        <circle
+                            cx="20"
+                            cy="20"
+                            r="7"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                        />
+
+                        <ellipse
+                            cx="20"
+                            cy="20"
+                            rx="17"
+                            ry="7"
+                            transform="rotate(-35 20 20)"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                        />
+
+                        <circle
+                            cx="31"
+                            cy="11"
+                            r="2.5"
+                            fill="currentColor"
+                        />
+
+                        <circle
+                            cx="20"
+                            cy="20"
+                            r="2"
+                            fill="currentColor"
+                        />
+
+                    </svg>
+
+
+                    <span>WORLDFORM<span>.</span></span>
+
+                </a>
+
+
+                <p class="footer-tagline">
+                    One Word. An Entire Universe.
+                </p>
+
+            </div>
+
+
+            <!-- ========================================
+                  SOCIAL MEDIA & CONTACT
+                  ======================================== -->
+
+            <nav
+                class="footer-connect"
+                aria-labelledby="footer-social-title"
+            >
+
+                <h2
+                    class="footer-connect-title"
+                    id="footer-social-title"
+                >
+                    Let's Connect
+                </h2>
+
+
+                <ul class="social-links">
+
+
+                    <!-- LinkedIn -->
+                    <li>
+
+                        <a
+                            class="social-link social-link--linkedin"
+                            href="https://www.linkedin.com/in/mo-men-ibrahim-7a0297308"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn profile, opens in a new tab"
+                            title="LinkedIn"
+                        >
+
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+
+                                <path d="M5.2 3.5a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3.35 9.35h3.7V21h-3.7V9.35Zm5.95 0h3.55v1.6h.05c.5-.95 1.7-1.95 3.5-1.95 3.75 0 4.45 2.45 4.45 5.65V21h-3.7v-5.65c0-1.35-.02-3.1-1.9-3.1-1.9 0-2.2 1.48-2.2 3V21H9.3V9.35Z" />
+
+                            </svg>
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- Instagram -->
+                    <li>
+
+                        <a
+                            class="social-link social-link--instagram"
+                            href="https://www.instagram.com/moamen.dev/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram profile, opens in a new tab"
+                            title="Instagram"
+                        >
+
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                aria-hidden="true"
+                            >
+
+                                <rect
+                                    x="3"
+                                    y="3"
+                                    width="18"
+                                    height="18"
+                                    rx="5"
+                                />
+
+                                <circle
+                                    cx="12"
+                                    cy="12"
+                                    r="4"
+                                />
+
+                                <circle
+                                    cx="17.5"
+                                    cy="6.7"
+                                    r="1"
+                                    fill="currentColor"
+                                    stroke="none"
+                                />
+
+                            </svg>
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- WhatsApp -->
+                    <li>
+
+                        <a
+                            class="social-link social-link--whatsapp"
+                            href="https://wa.me/201018849526"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Contact on WhatsApp, opens in a new tab"
+                            title="WhatsApp"
+                        >
+
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+
+                                <path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3.5 20l1.1-4.4a8.2 8.2 0 1 1 15.6-3.9Z" />
+
+                                <path d="M8.7 8.2c.2-.5.5-.5.8-.5h.4c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.7.8c.3.1.4.3.4.5 0 .3-.2 1-.7 1.4-.5.4-1.1.6-1.8.5-1.1-.2-2.5-.9-3.8-2.1-1.1-1-2-2.4-2.2-3.5-.2-.9.1-1.7.6-2.3Z" />
+
+                            </svg>
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- GitHub -->
+                    <li>
+
+                        <a
+                            class="social-link social-link--github"
+                            href="https://github.com/moamen-ibrahim"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="GitHub profile, opens in a new tab"
+                            title="GitHub"
+                        >
+
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+
+                                <path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.55.1.75-.24.75-.53v-2.07c-3.08.67-3.73-1.3-3.73-1.3-.5-1.28-1.23-1.62-1.23-1.62-1-.69.08-.68.08-.68 1.1.08 1.68 1.13 1.68 1.13.98 1.67 2.57 1.19 3.2.91.1-.71.39-1.19.7-1.46-2.46-.28-5.05-1.23-5.05-5.48 0-1.21.43-2.2 1.13-2.97-.11-.28-.49-1.41.11-2.94 0 0 .92-.3 3.04 1.13a10.5 10.5 0 0 1 5.54 0c2.11-1.43 3.03-1.13 3.03-1.13.61 1.53.23 2.66.12 2.94.7.77 1.12 1.76 1.12 2.97 0 4.26-2.6 5.2-5.07 5.47.4.35.75 1.02.75 2.06v3.04c0 .29.2.64.76.53A11.1 11.1 0 0 0 12 .9Z" />
+
+                            </svg>
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- TikTok -->
+                    <li>
+
+                        <a
+                            class="social-link social-link--tiktok"
+                            href="https://www.tiktok.com/@moamen.dev"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="TikTok profile, opens in a new tab"
+                            title="TikTok"
+                        >
+
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+
+                                <path d="M19.6 7.1a5.8 5.8 0 0 1-3.5-1.2v8.2a6.1 6.1 0 1 1-5.3-6.1v3.4a2.8 2.8 0 1 0 1.9 2.7V2.5h3.4c.1 2.1 1.5 3.9 3.5 4.4v.2Z" />
+
+                            </svg>
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- Gmail -->
+                    <li>
+
+                        <a
+                            class="social-link social-link--email"
+                            href="https://mail.google.com/mail/?view=cm&fs=1&to=moomenebrahime44@gmail.com"
+                            aria-label="Send an email to Mo'men"
+                            title="Email"
+                        >
+
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+
+                                <rect
+                                    x="3"
+                                    y="5"
+                                    width="18"
+                                    height="14"
+                                    rx="2"
+                                />
+
+                                <path d="m4 7 8 6 8-6" />
+
+                            </svg>
+
+                        </a>
+
+                    </li>
+
+
+                </ul>
+
+            </nav>
+
+
+            <!-- ========================================
+                  CREATOR CREDIT
+                  ======================================== -->
+
+            <div class="footer-meta">
+
+                <p class="creator-credit">
+                    Concept &amp; Development by
+                    <span>Mo'men Ibrahim Abdullah</span>
+                </p>
+
+
+                <p class="copyright">
+                    &copy; 2026 WORLDFORM. All rights reserved.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
